@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "Operational Insights and Weather Forecasting Powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
